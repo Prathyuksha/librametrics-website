@@ -1,0 +1,1819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibraMetrics - Smart Testing Infrastructure</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">LibraMetrics</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#machines">Machines</a></li>
+                <li><a href="#architecture">Architecture</a></li>
+                <li><a href="#sections">Technical Docs</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+            <button class="mobile-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                TANSEED 8.0 Ready | Deep-Tech Startup
+            </div>
+            <h1 class="hero-title">
+                Transform Legacy Testing Machines into
+                <span class="gradient-text">AI-Powered Smart Systems</span>
+            </h1>
+            <p class="hero-subtitle">
+                IoT retrofit kits + SaaS analytics for engineering test equipment.
+                Modernize 1990s-era analog machines at <strong>10% the cost</strong> of replacement.
+            </p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-value">10+</span>
+                    <span class="stat-label">Machine Types</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value">90%</span>
+                    <span class="stat-label">Cost Savings</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value">₹25K-75K</span>
+                    <span class="stat-label">Per Machine Kit</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#architecture" class="btn btn-primary">
+                    <span>View Architecture</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#sections" class="btn btn-secondary">Technical Documentation</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="machine-preview">
+                <img src="https://placehold.co/600x400/1a1a2e/6366f1?text=Smart+Testing+Machine" alt="Smart Testing Machine">
+                <div class="preview-overlay">
+                    <div class="data-stream">
+                        <span class="data-point">σ = 512 MPa</span>
+                        <span class="data-point">ε = 18.5%</span>
+                        <span class="data-point">E = 200 GPa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About LibraMetrics</span>
+                <h2 class="section-title">Deep-Tech Engineering Test Equipment Modernization</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">🏢</div>
+                    <h3>Company</h3>
+                    <p>LibraMetrics Technologies Private Limited - A deep-tech startup revolutionizing India's testing laboratory ecosystem.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Target Market</h3>
+                    <p>Engineering colleges, construction testing labs, and industrial QC facilities across India.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">💡</div>
+                    <h3>Business Model</h3>
+                    <p>IoT retrofit kits combined with SaaS analytics platform for legacy testing machines.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🚀</div>
+                    <h3>Funding Stage</h3>
+                    <p>Pre-seed stage with active TANSEED 8.0 application for deep-tech funding.</p>
+                </div>
+            </div>
+            <div class="value-prop">
+                <div class="value-prop-content">
+                    <h3>Core Value Proposition</h3>
+                    <p class="value-statement">
+                        Transform 1990s-era analog testing machines into AI-powered smart systems at
+                        <span class="highlight">10% the cost of replacement</span>.
+                    </p>
+                    <ul class="value-list">
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            Non-invasive retrofit - preserves existing calibration
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            Real-time data acquisition and cloud analytics
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            AI-powered quality predictions and anomaly detection
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            Standards compliant (IS, ASTM, ISO)
+                        </li>
+                    </ul>
+                </div>
+                <div class="value-prop-image">
+                    <img src="https://placehold.co/500x350/1a1a2e/10b981?text=IoT+Retrofit+Kit" alt="IoT Retrofit Kit">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Machines Section -->
+    <section class="section machines" id="machines">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Target Machines</span>
+                <h2 class="section-title">10 Machine Categories Supported</h2>
+                <p class="section-desc">Complete intelligent system architecture for engineering test equipment</p>
+            </div>
+            <div class="machines-grid">
+                <div class="machine-card" data-machine="utm">
+                    <div class="machine-number">01</div>
+                    <div class="machine-icon">
+                        <img src="https://placehold.co/80x80/6366f1/ffffff?text=UTM" alt="UTM">
+                    </div>
+                    <h3>Universal Testing Machine</h3>
+                    <p class="machine-test">Tensile, Compression Testing</p>
+                    <p class="machine-output">Output: Stress-Strain Curve</p>
+                    <a href="#section1" class="machine-link">View Specs →</a>
+                </div>
+                <div class="machine-card" data-machine="ctm">
+                    <div class="machine-number">02</div>
+                    <div class="machine-icon">
+                        <img src="https://placehold.co/80x80/10b981/ffffff?text=CTM" alt="CTM">
+                    </div>
+                    <h3>Compression Testing Machine</h3>
+                    <p class="machine-test">Concrete Cube Crushing</p>
+                    <p class="machine-output">Output: Compressive Strength</p>
+                    <a href="#section1" class="machine-link">View Specs →</a>
+                </div>
+                <div class="machine-card" data-machine="impact">
+                    <div class="machine-number">03</div>
+                    <div class="machine-icon">
+                        <img src="https://placehold.co/80x80/f59e0b/ffffff?text=IMP" alt="Impact">
+                    </div>
+                    <h3>Impact Testing Machine</h3>
+                    <p class="machine-test">Izod/Charpy Impact</p>
+                    <p class="machine-output">Output: Impact Energy (J)</p>
+                    <a href="#section1" class="machine-link">View Specs →</a>
+                </div>
+                <div class="machine-card" data-machine="hardness">
+                    <div class="machine-number">04</div>
+                    <div class="machine-icon">
+                        <img src="https://placehold.co/80x80/ef4444/ffffff?text=HRD" alt="Hardness">
+                    </div>
+                    <h3>Hardness Testers</h3>
+                    <p class="machine-test">Brinell, Rockwell, Vickers</p>
+                    <p class="machine-output">Output: Hardness Number</p>
+                    <a href="#section1" class="machine-link">View Specs →</a>
+                </div>
+                <div class="machine-card" data-machine="fatigue">
+                    <div class="machine-number">05</div>
+                    <div class="machine-icon">
+                        <img src="https://placehold.co/80x80/8b5cf6/ffffff?text=FTG" alt="Fatigue">
+                    </div>
+                    <h3>Fatigue Testing Machine</h3>
+                    <p class="machine-test">Cyclic Loading</p>
+                    <p class="machine-output">Output: S-N Curve, Fatigue Life</p>
+                    <a href="#section1" class="machine-link">View Specs →</a>
+                </div>
+                <div class="machine-card" data-machine="torsion">
+                    <div class="machine-number">06</div>
+                    <div class="machine-icon">
+                        <img src="https://placehold.co/80x80/ec4899/ffffff?text=TOR" alt="Torsion">
+                    </div>
+                    <h3>Torsion Testing Machine</h3>
+                    <p class="machine-test">Twisting</p>
+                    <p class="machine-output">Output: Shear Modulus, Twist Angle</p>
+                    <a href="#section1" class="machine-link">View Specs →</a>
+                </div>
+                <div class="machine-card" data-machine="flexural">
+                    <div class="machine-number">07</div>
+                    <div class="machine-icon">
+                        <img src="https://placehold.co/80x80/14b8a6/ffffff?text=FLX" alt="Flexural">
+                    </div>
+                    <h3>Flexural Testing Machine</h3>
+                    <p class="machine-test">3-point/4-point Bending</p>
+                    <p class="machine-output">Output: Flexural Strength</p>
+                    <a href="#section1" class="machine-link">View Specs →</a>
+                </div>
+                <div class="machine-card" data-machine="shear">
+                    <div class="machine-number">08</div>
+                    <div class="machine-icon">
+                        <img src="https://placehold.co/80x80/f97316/ffffff?text=SHR" alt="Shear">
+                    </div>
+                    <h3>Shear Testing Machine</h3>
+                    <p class="machine-test">Direct/Punch Shear</p>
+                    <p class="machine-output">Output: Shear Strength</p>
+                    <a href="#section1" class="machine-link">View Specs →</a>
+                </div>
+                <div class="machine-card" data-machine="creep">
+                    <div class="machine-number">09</div>
+                    <div class="machine-icon">
+                        <img src="https://placehold.co/80x80/06b6d4/ffffff?text=CRP" alt="Creep">
+                    </div>
+                    <h3>Creep Testing Machine</h3>
+                    <p class="machine-test">Long-Duration Loading</p>
+                    <p class="machine-output">Output: Creep Curve</p>
+                    <a href="#section1" class="machine-link">View Specs →</a>
+                </div>
+                <div class="machine-card" data-machine="spring">
+                    <div class="machine-number">10</div>
+                    <div class="machine-icon">
+                        <img src="https://placehold.co/80x80/84cc16/ffffff?text=SPR" alt="Spring">
+                    </div>
+                    <h3>Spring Testing Machine</h3>
+                    <p class="machine-test">Compression/Extension</p>
+                    <p class="machine-output">Output: Spring Constant</p>
+                    <a href="#section1" class="machine-link">View Specs →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Overview -->
+    <section class="section architecture" id="architecture">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">System Architecture</span>
+                <h2 class="section-title">IoT Data Flow Architecture</h2>
+                <p class="section-desc">Complete data pipeline from sensor to cloud</p>
+            </div>
+            <div class="architecture-diagram">
+                <div class="arch-layer">
+                    <div class="layer-header">
+                        <span class="layer-num">L1</span>
+                        <h4>Signal Conditioning</h4>
+                    </div>
+                    <div class="layer-content">
+                        <div class="layer-item">Amplification</div>
+                        <div class="layer-item">Filtering</div>
+                        <div class="layer-item">Isolation</div>
+                        <div class="layer-item">Protection</div>
+                    </div>
+                </div>
+                <div class="arch-arrow">↓</div>
+                <div class="arch-layer">
+                    <div class="layer-header">
+                        <span class="layer-num">L2</span>
+                        <h4>Data Acquisition</h4>
+                    </div>
+                    <div class="layer-content">
+                        <div class="layer-item">24-bit ADC</div>
+                        <div class="layer-item">STM32/ESP32</div>
+                        <div class="layer-item">Calibration</div>
+                        <div class="layer-item">Buffering</div>
+                    </div>
+                </div>
+                <div class="arch-arrow">↓</div>
+                <div class="arch-layer">
+                    <div class="layer-header">
+                        <span class="layer-num">L3</span>
+                        <h4>Edge Computing</h4>
+                    </div>
+                    <div class="layer-content">
+                        <div class="layer-item">Raspberry Pi 4</div>
+                        <div class="layer-item">Local ML</div>
+                        <div class="layer-item">Real-time Display</div>
+                        <div class="layer-item">Offline Mode</div>
+                    </div>
+                </div>
+                <div class="arch-arrow">↓</div>
+                <div class="arch-layer">
+                    <div class="layer-header">
+                        <span class="layer-num">L4</span>
+                        <h4>Connectivity</h4>
+                    </div>
+                    <div class="layer-content">
+                        <div class="layer-item">MQTT/TLS</div>
+                        <div class="layer-item">REST API</div>
+                        <div class="layer-item">WebSocket</div>
+                        <div class="layer-item">Delta Encoding</div>
+                    </div>
+                </div>
+                <div class="arch-arrow">↓</div>
+                <div class="arch-layer cloud-layer">
+                    <div class="layer-header">
+                        <span class="layer-num">L5</span>
+                        <h4>Cloud Platform</h4>
+                    </div>
+                    <div class="layer-content">
+                        <div class="layer-item">TimescaleDB</div>
+                        <div class="layer-item">Stream Processing</div>
+                        <div class="layer-item">ML Inference</div>
+                        <div class="layer-item">Dashboard</div>
+                    </div>
+                </div>
+            </div>
+            <div class="controller-matrix">
+                <h3>Controller Selection Matrix</h3>
+                <div class="table-wrapper">
+                    <table class="tech-table">
+                        <thead>
+                            <tr>
+                                <th>Requirement</th>
+                                <th>ESP32</th>
+                                <th>STM32</th>
+                                <th>Arduino</th>
+                                <th>Raspberry Pi</th>
+                                <th>Industrial PLC</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Cost</td>
+                                <td class="rating-high">₹400</td>
+                                <td class="rating-high">₹600</td>
+                                <td class="rating-high">₹500</td>
+                                <td class="rating-medium">₹4,500</td>
+                                <td class="rating-low">₹15,000+</td>
+                            </tr>
+                            <tr>
+                                <td>ADC Quality</td>
+                                <td class="rating-low">12-bit</td>
+                                <td class="rating-high">16-bit</td>
+                                <td class="rating-low">10-bit</td>
+                                <td class="rating-medium">External</td>
+                                <td class="rating-high">24-bit</td>
+                            </tr>
+                            <tr>
+                                <td>Real-time</td>
+                                <td class="rating-medium">Good</td>
+                                <td class="rating-high">Excellent</td>
+                                <td class="rating-medium">Good</td>
+                                <td class="rating-low">Poor</td>
+                                <td class="rating-high">Excellent</td>
+                            </tr>
+                            <tr>
+                                <td>Connectivity</td>
+                                <td class="rating-high">WiFi+BLE</td>
+                                <td class="rating-medium">External</td>
+                                <td class="rating-low">External</td>
+                                <td class="rating-high">Full Stack</td>
+                                <td class="rating-medium">Ethernet</td>
+                            </tr>
+                            <tr>
+                                <td>Reliability</td>
+                                <td class="rating-medium">Medium</td>
+                                <td class="rating-high">High</td>
+                                <td class="rating-low">Low</td>
+                                <td class="rating-medium">Medium</td>
+                                <td class="rating-high">Industrial</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="table-note"><strong>Recommendation:</strong> STM32F4 + ESP32 combo for optimal cost-performance. STM32 handles precision ADC and real-time control; ESP32 manages connectivity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Documentation Sections -->
+    <section class="section sections" id="sections">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Technical Documentation</span>
+                <h2 class="section-title">8 Comprehensive Architecture Sections</h2>
+                <p class="section-desc">Implementation-ready specifications for TANSEED & investor review</p>
+            </div>
+
+            <!-- Section Navigation -->
+            <div class="section-nav">
+                <button class="section-nav-btn active" data-section="section1">1. Sensor Architecture</button>
+                <button class="section-nav-btn" data-section="section2">2. IoT Data Flow</button>
+                <button class="section-nav-btn" data-section="section3">3. Calculation Engine</button>
+                <button class="section-nav-btn" data-section="section4">4. AI Logic Translation</button>
+                <button class="section-nav-btn" data-section="section5">5. ML Architecture</button>
+                <button class="section-nav-btn" data-section="section6">6. Visualization</button>
+                <button class="section-nav-btn" data-section="section7">7. Decision System</button>
+                <button class="section-nav-btn" data-section="section8">8. Scalability</button>
+            </div>
+
+            <!-- Section 1: Sensor Architecture -->
+            <div class="tech-section active" id="section1">
+                <div class="tech-section-header">
+                    <h3><span class="section-number">01</span> Sensor Architecture</h3>
+                    <p>Complete sensor requirements for each machine type</p>
+                </div>
+
+                <div class="simple-explanation">
+                    <h4>📖 Simple Explanation</h4>
+                    <p>Sensors are the "eyes and ears" of our smart system. Just like how a doctor uses a stethoscope to listen to your heart, we use specialized sensors to measure force, movement, and strain in testing machines. These sensors convert physical measurements into electrical signals that our computer can understand and analyze.</p>
+                </div>
+
+                <div class="sensor-categories">
+                    <h4>Required Sensor Categories</h4>
+                    <div class="sensor-grid">
+                        <div class="sensor-cat">
+                            <span class="sensor-icon">⚖️</span>
+                            <h5>Force Measurement</h5>
+                            <p>Load cells (S-type, pancake, beam) for measuring applied forces</p>
+                        </div>
+                        <div class="sensor-cat">
+                            <span class="sensor-icon">📏</span>
+                            <h5>Displacement</h5>
+                            <p>LVDT, encoders, laser sensors for position tracking</p>
+                        </div>
+                        <div class="sensor-cat">
+                            <span class="sensor-icon">🔬</span>
+                            <h5>Strain</h5>
+                            <p>Strain gauges, extensometers for deformation measurement</p>
+                        </div>
+                        <div class="sensor-cat">
+                            <span class="sensor-icon">🔄</span>
+                            <h5>Angular</h5>
+                            <p>Rotary encoders, inclinometers for rotation tracking</p>
+                        </div>
+                        <div class="sensor-cat">
+                            <span class="sensor-icon">⚡</span>
+                            <h5>Speed/Frequency</h5>
+                            <p>Tachometers, proximity sensors for rate measurement</p>
+                        </div>
+                        <div class="sensor-cat">
+                            <span class="sensor-icon">🌡️</span>
+                            <h5>Temperature</h5>
+                            <p>Thermocouples, RTDs for thermal monitoring</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UTM Sensor Spec -->
+                <div class="machine-spec">
+                    <h4>Universal Testing Machine (UTM) - Sensor Specification</h4>
+                    <div class="table-wrapper">
+                        <table class="spec-table">
+                            <thead>
+                                <tr>
+                                    <th>Sensor Type</th>
+                                    <th>Model/Spec</th>
+                                    <th>Range</th>
+                                    <th>Accuracy</th>
+                                    <th>Cost (₹)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Load Cell (Primary)</td>
+                                    <td>S-type, Zemic H3-C3</td>
+                                    <td>0-100 kN</td>
+                                    <td>±0.03% FS</td>
+                                    <td>8,000-12,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Displacement (LVDT)</td>
+                                    <td>Honeywell MLT Series</td>
+                                    <td>±50mm</td>
+                                    <td>±0.1% FS</td>
+                                    <td>5,000-8,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Extensometer</td>
+                                    <td>Clip-on, 50mm gauge</td>
+                                    <td>0-10mm</td>
+                                    <td>Class 1 (ISO 9513)</td>
+                                    <td>15,000-25,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Crosshead Encoder</td>
+                                    <td>Incremental, 2000 PPR</td>
+                                    <td>0-500mm</td>
+                                    <td>±0.01mm</td>
+                                    <td>3,000-5,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Temperature Sensor</td>
+                                    <td>PT100 RTD</td>
+                                    <td>-50 to 200°C</td>
+                                    <td>±0.3°C</td>
+                                    <td>500-1,000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="placement-diagram">
+                        <img src="https://placehold.co/800x400/1a1a2e/6366f1?text=UTM+Sensor+Placement+Diagram" alt="UTM Sensor Placement">
+                        <p class="diagram-caption">Sensor placement locations on Universal Testing Machine</p>
+                    </div>
+                </div>
+
+                <!-- CTM Sensor Spec -->
+                <div class="machine-spec">
+                    <h4>Compression Testing Machine (CTM) - Sensor Specification</h4>
+                    <div class="table-wrapper">
+                        <table class="spec-table">
+                            <thead>
+                                <tr>
+                                    <th>Sensor Type</th>
+                                    <th>Model/Spec</th>
+                                    <th>Range</th>
+                                    <th>Accuracy</th>
+                                    <th>Cost (₹)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Load Cell (Pancake)</td>
+                                    <td>HBM C6A 200kN</td>
+                                    <td>0-2000 kN</td>
+                                    <td>±0.02% FS</td>
+                                    <td>25,000-40,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Displacement Sensor</td>
+                                    <td>Linear Pot, 100mm</td>
+                                    <td>0-100mm</td>
+                                    <td>±0.5% FS</td>
+                                    <td>2,000-3,500</td>
+                                </tr>
+                                <tr>
+                                    <td>Loading Rate Sensor</td>
+                                    <td>Pressure Transducer</td>
+                                    <td>0-400 bar</td>
+                                    <td>±0.25% FS</td>
+                                    <td>4,000-6,000</td>
+                                </tr>
+                                <tr>
+                                    <td>Proximity Sensor</td>
+                                    <td>Inductive, 10mm range</td>
+                                    <td>0-10mm</td>
+                                    <td>±0.1mm</td>
+                                    <td>800-1,200</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="cost-summary">
+                    <h4>Sensor Cost Summary (Per Machine)</h4>
+                    <div class="cost-grid">
+                        <div class="cost-item">
+                            <span class="cost-machine">UTM</span>
+                            <span class="cost-value">₹32,000 - ₹51,000</span>
+                            <span class="cost-complexity complexity-high">High</span>
+                        </div>
+                        <div class="cost-item">
+                            <span class="cost-machine">CTM</span>
+                            <span class="cost-value">₹32,000 - ₹51,000</span>
+                            <span class="cost-complexity complexity-medium">Medium</span>
+                        </div>
+                        <div class="cost-item">
+                            <span class="cost-machine">Impact</span>
+                            <span class="cost-value">₹15,000 - ₹25,000</span>
+                            <span class="cost-complexity complexity-medium">Medium</span>
+                        </div>
+                        <div class="cost-item">
+                            <span class="cost-machine">Hardness</span>
+                            <span class="cost-value">₹12,000 - ₹20,000</span>
+                            <span class="cost-complexity complexity-low">Low</span>
+                        </div>
+                        <div class="cost-item">
+                            <span class="cost-machine">Fatigue</span>
+                            <span class="cost-value">₹45,000 - ₹70,000</span>
+                            <span class="cost-complexity complexity-high">High</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: IoT Data Flow -->
+            <div class="tech-section" id="section2">
+                <div class="tech-section-header">
+                    <h3><span class="section-number">02</span> IoT Data Flow Architecture</h3>
+                    <p>Complete data pipeline from sensor to cloud</p>
+                </div>
+
+                <div class="simple-explanation">
+                    <h4>📖 Simple Explanation</h4>
+                    <p>Think of the data flow like a postal system. The sensor is like writing a letter (creating data), the signal conditioning is like putting it in an envelope (packaging), the microcontroller is like the local post office (processing), and the cloud is like the central sorting facility (storage and analysis). Each step ensures your "letter" arrives safely and can be read correctly.</p>
+                </div>
+
+                <div class="data-flow-visual">
+                    <div class="flow-step">
+                        <div class="flow-icon">📡</div>
+                        <h5>Signal Conditioning</h5>
+                        <ul>
+                            <li>Instrumentation amplifiers (INA128)</li>
+                            <li>Anti-aliasing filters (4th order Butterworth)</li>
+                            <li>Galvanic isolation (ISO124)</li>
+                            <li>TVS diode protection</li>
+                        </ul>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-icon">🔌</div>
+                        <h5>Data Acquisition</h5>
+                        <ul>
+                            <li>ADS1256 24-bit ADC</li>
+                            <li>30 kSPS per channel</li>
+                            <li>STM32F446 MCU</li>
+                            <li>Circular buffer (1MB)</li>
+                        </ul>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-icon">💻</div>
+                        <h5>Edge Computing</h5>
+                        <ul>
+                            <li>Raspberry Pi 4 (4GB)</li>
+                            <li>TensorFlow Lite inference</li>
+                            <li>7" touchscreen display</li>
+                            <li>SQLite local storage</li>
+                        </ul>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-icon">☁️</div>
+                        <h5>Cloud Platform</h5>
+                        <ul>
+                            <li>AWS IoT Core / MQTT</li>
+                            <li>TimescaleDB time-series</li>
+                            <li>Lambda stream processing</li>
+                            <li>React dashboard</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="sampling-rates">
+                    <h4>Minimum Sampling Rate Requirements</h4>
+                    <div class="table-wrapper">
+                        <table class="spec-table">
+                            <thead>
+                                <tr>
+                                    <th>Machine</th>
+                                    <th>Min Rate</th>
+                                    <th>Recommended</th>
+                                    <th>Justification</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>UTM</td>
+                                    <td>100 Hz</td>
+                                    <td>1000 Hz</td>
+                                    <td>Capture yield point transition (typically 10-50ms event)</td>
+                                </tr>
+                                <tr>
+                                    <td>CTM</td>
+                                    <td>10 Hz</td>
+                                    <td>100 Hz</td>
+                                    <td>IS 516 requires loading rate monitoring (14 N/mm²/s)</td>
+                                </tr>
+                                <tr>
+                                    <td>Impact</td>
+                                    <td>10 kHz</td>
+                                    <td>50 kHz</td>
+                                    <td>Impact duration ~1-5ms, need 50+ points per event</td>
+                                </tr>
+                                <tr>
+                                    <td>Fatigue</td>
+                                    <td>10× test freq</td>
+                                    <td>100× test freq</td>
+                                    <td>Nyquist: minimum 10 samples per cycle for waveform</td>
+                                </tr>
+                                <tr>
+                                    <td>Creep</td>
+                                    <td>0.1 Hz</td>
+                                    <td>1 Hz</td>
+                                    <td>Slow phenomenon, but need resolution for tertiary creep</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="data-packet">
+                    <h4>Data Packet Structure (JSON Schema)</h4>
+                    <pre class="code-block"><code>{
+  "device_id": "LM-UTM-001",
+  "timestamp": "2024-01-15T10:30:45.123Z",
+  "test_id": "TEST-2024-0142",
+  "sequence": 15234,
+  "channels": {
+    "force": {
+      "raw": 32456,
+      "calibrated": 45.67,
+      "unit": "kN",
+      "quality": 0.98
+    },
+    "displacement": {
+      "raw": 12890,
+      "calibrated": 5.234,
+      "unit": "mm",
+      "quality": 0.99
+    },
+    "strain": {
+      "raw": 8934,
+      "calibrated": 0.00234,
+      "unit": "mm/mm",
+      "quality": 0.97
+    }
+  },
+  "derived": {
+    "stress": 456.7,
+    "stress_unit": "MPa"
+  },
+  "status": {
+    "temp_c": 25.3,
+    "battery_pct": 100,
+    "wifi_rssi": -45
+  }
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- Section 3: Calculation Engine -->
+            <div class="tech-section" id="section3">
+                <div class="tech-section-header">
+                    <h3><span class="section-number">03</span> Calculation Engine</h3>
+                    <p>Formula mapping from raw signals to engineering values</p>
+                </div>
+
+                <div class="simple-explanation">
+                    <h4>📖 Simple Explanation</h4>
+                    <p>The calculation engine is like a translator that converts raw sensor readings (like millivolts) into meaningful engineering values (like stress in MPa). Just as a calculator turns button presses into mathematical results, our engine transforms electrical signals into test results that engineers can use to make decisions.</p>
+                </div>
+
+                <div class="formula-section">
+                    <h4>Universal Testing Machine (UTM) - Calculation Pipeline</h4>
+                    <div class="formula-flow">
+                        <div class="formula-stage">
+                            <h5>Raw Input</h5>
+                            <p>Load cell: mV</p>
+                            <p>LVDT: V</p>
+                            <p>Extensometer: mV</p>
+                        </div>
+                        <div class="formula-arrow">→</div>
+                        <div class="formula-stage">
+                            <h5>Intermediate</h5>
+                            <p>Force F (kN)</p>
+                            <p>Displacement ΔL (mm)</p>
+                            <p>Gauge Strain εg</p>
+                        </div>
+                        <div class="formula-arrow">→</div>
+                        <div class="formula-stage">
+                            <h5>Engineering Output</h5>
+                            <p>Stress σ (MPa)</p>
+                            <p>Strain ε (%)</p>
+                            <p>Young's Modulus E</p>
+                        </div>
+                    </div>
+
+                    <div class="formula-cards">
+                        <div class="formula-card">
+                            <h5>Stress Calculation</h5>
+                            <div class="formula">σ = F / A₀</div>
+                            <p class="formula-desc">Where F = Force (N), A₀ = Original cross-sectional area (mm²)</p>
+                        </div>
+                        <div class="formula-card">
+                            <h5>Strain Calculation</h5>
+                            <div class="formula">ε = ΔL / L₀</div>
+                            <p class="formula-desc">Where ΔL = Change in length (mm), L₀ = Gauge length (mm)</p>
+                        </div>
+                        <div class="formula-card">
+                            <h5>Young's Modulus</h5>
+                            <div class="formula">E = σ / ε</div>
+                            <p class="formula-desc">Slope of linear elastic region (GPa)</p>
+                        </div>
+                        <div class="formula-card">
+                            <h5>Yield Strength (0.2% offset)</h5>
+                            <div class="formula">σy @ ε = 0.002</div>
+                            <p class="formula-desc">Stress at 0.2% plastic strain offset</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formula-section">
+                    <h4>All Machine Formulas Reference</h4>
+                    <div class="table-wrapper">
+                        <table class="spec-table formula-table">
+                            <thead>
+                                <tr>
+                                    <th>Machine</th>
+                                    <th>Primary Formulas</th>
+                                    <th>Derived Values</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>UTM</strong></td>
+                                    <td>σ = F/A, ε = ΔL/L, E = σ/ε</td>
+                                    <td>Yield point, UTS, elongation %, reduction of area</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>CTM</strong></td>
+                                    <td>fc = P/A</td>
+                                    <td>Characteristic strength, grade compliance</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Impact</strong></td>
+                                    <td>E = WR(cosβ - cosα)</td>
+                                    <td>Impact energy (J), ductility index</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Hardness</strong></td>
+                                    <td>BHN = 2P/(πD(D-√(D²-d²)))</td>
+                                    <td>Hardness number per scale (HRC, HRB, HV)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Fatigue</strong></td>
+                                    <td>σa = σ'f(2Nf)^b (Basquin)</td>
+                                    <td>S-N curve, fatigue life Nf</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Torsion</strong></td>
+                                    <td>τ = Tr/J, θ = TL/GJ</td>
+                                    <td>Shear modulus G, angle of twist</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Flexural</strong></td>
+                                    <td>σf = 3FL/2bd² (3-point)</td>
+                                    <td>Flexural strength, flexural modulus</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Shear</strong></td>
+                                    <td>τ = F/A</td>
+                                    <td>Shear strength</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Creep</strong></td>
+                                    <td>ε(t) = ε₀ + εp·t^n</td>
+                                    <td>Creep curve parameters, creep rate</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Spring</strong></td>
+                                    <td>k = F/x</td>
+                                    <td>Spring constant, linearity coefficient</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="calibration-section">
+                    <h4>Signal Processing & Calibration</h4>
+                    <div class="processing-grid">
+                        <div class="processing-item">
+                            <h5>Multi-Point Calibration</h5>
+                            <p>5-point calibration at 0%, 25%, 50%, 75%, 100% of range</p>
+                            <p>Polynomial fitting (2nd or 3rd order)</p>
+                        </div>
+                        <div class="processing-item">
+                            <h5>Digital Filtering</h5>
+                            <p>Low-pass Butterworth (fc = 100Hz for UTM)</p>
+                            <p>Moving average (n=10) for display smoothing</p>
+                        </div>
+                        <div class="processing-item">
+                            <h5>Zero Drift Compensation</h5>
+                            <p>Auto-zero before each test</p>
+                            <p>Temperature-compensated drift correction</p>
+                        </div>
+                        <div class="processing-item">
+                            <h5>Noise Rejection</h5>
+                            <p>50Hz notch filter for mains interference</p>
+                            <p>Median filter for spike removal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 4: AI Logic Translation -->
+            <div class="tech-section" id="section4">
+                <div class="tech-section-header">
+                    <h3><span class="section-number">04</span> Human Reasoning → AI Logic Translation</h3>
+                    <p>Mapping subjective engineering judgment to computable logic</p>
+                </div>
+
+                <div class="simple-explanation">
+                    <h4>📖 Simple Explanation</h4>
+                    <p>Experienced engineers can look at test results and intuitively know if something is "good" or "bad." Our AI system learns these expert judgments and converts them into mathematical rules. Instead of saying "the material is strong," we define exactly what measurements make it strong - like having yield strength above 500 MPa AND elongation above 12%.</p>
+                </div>
+
+                <div class="logic-translation">
+                    <h4>Human Judgment to Computational Logic</h4>
+                    <div class="translation-grid">
+                        <div class="translation-item">
+                            <div class="human-judgment">
+                                <span class="judgment-icon">👤</span>
+                                <p>"Material is strong"</p>
+                            </div>
+                            <div class="translation-arrow">→</div>
+                            <div class="ai-logic">
+                                <span class="logic-icon">🤖</span>
+                                <code>σy > σ_min AND σu > σy × 1.08 AND elongation > ε_min</code>
+                            </div>
+                        </div>
+                        <div class="translation-item">
+                            <div class="human-judgment">
+                                <span class="judgment-icon">👤</span>
+                                <p>"Concrete is acceptable"</p>
+                            </div>
+                            <div class="translation-arrow">→</div>
+                            <div class="ai-logic">
+                                <span class="logic-icon">🤖</span>
+                                <code>fc_individual > fck - 3 AND fc_avg > fck + 0.825×s</code>
+                            </div>
+                        </div>
+                        <div class="translation-item">
+                            <div class="human-judgment">
+                                <span class="judgment-icon">👤</span>
+                                <p>"Test is valid"</p>
+                            </div>
+                            <div class="translation-arrow">→</div>
+                            <div class="ai-logic">
+                                <span class="logic-icon">🤖</span>
+                                <code>dimensions_ok AND rate_ok AND temp_ok AND no_anomalies</code>
+                            </div>
+                        </div>
+                        <div class="translation-item">
+                            <div class="human-judgment">
+                                <span class="judgment-icon">👤</span>
+                                <p>"Failure will occur soon"</p>
+                            </div>
+                            <div class="translation-arrow">→</div>
+                            <div class="ai-logic">
+                                <span class="logic-icon">🤖</span>
+                                <code>predicted_cycles < 0.9 × required AND trend > threshold</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="logic-types">
+                    <h4>Logic Implementation Types</h4>
+                    <div class="table-wrapper">
+                        <table class="spec-table">
+                            <thead>
+                                <tr>
+                                    <th>Logic Type</th>
+                                    <th>Implementation</th>
+                                    <th>Example Application</th>
+                                    <th>Complexity</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Threshold Logic</strong></td>
+                                    <td>Simple comparisons</td>
+                                    <td>IF yield > 500 MPa THEN "Fe500 Grade"</td>
+                                    <td class="complexity-low">Low</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Rule-Based AI</strong></td>
+                                    <td>Decision trees, expert systems</td>
+                                    <td>Multi-condition IS 1786 compliance check</td>
+                                    <td class="complexity-medium">Medium</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>ML Classification</strong></td>
+                                    <td>Random Forest, XGBoost</td>
+                                    <td>Material type ID from curve shape</td>
+                                    <td class="complexity-medium">Medium</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>ML Regression</strong></td>
+                                    <td>Linear, polynomial, neural nets</td>
+                                    <td>28-day strength from 7-day data</td>
+                                    <td class="complexity-medium">Medium</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Anomaly Detection</strong></td>
+                                    <td>Isolation Forest, Autoencoder</td>
+                                    <td>Detect test irregularities/fraud</td>
+                                    <td class="complexity-high">High</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Predictive Models</strong></td>
+                                    <td>LSTM, survival analysis</td>
+                                    <td>Remaining useful life estimation</td>
+                                    <td class="complexity-high">High</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="decision-tree-example">
+                    <h4>Example: Steel Rebar Grade Classification (IS 1786)</h4>
+                    <div class="tree-visual">
+                        <img src="https://placehold.co/800x400/1a1a2e/10b981?text=Decision+Tree+Diagram" alt="Decision Tree">
+                    </div>
+                    <pre class="code-block"><code>def classify_rebar_grade(yield_strength, uts, elongation, uts_ys_ratio):
+    """
+    Classify steel rebar per IS 1786:2008
+    Returns: Grade string or "REJECT"
+    """
+    if uts_ys_ratio < 1.08:
+        return "REJECT: UTS/YS ratio below minimum"
+
+    if yield_strength >= 550 and uts >= 600 and elongation >= 10:
+        return "Fe 550D" if elongation >= 14.5 else "Fe 550"
+    elif yield_strength >= 500 and uts >= 545:
+        if elongation >= 16:
+            return "Fe 500D"  # Ductile grade
+        elif elongation >= 12:
+            return "Fe 500S"  # Seismic grade
+        else:
+            return "Fe 500"
+    elif yield_strength >= 415 and uts >= 485 and elongation >= 14.5:
+        return "Fe 415"
+    else:
+        return "REJECT: Does not meet any grade"</code></pre>
+                </div>
+            </div>
+
+            <!-- Section 5: ML Architecture -->
+            <div class="tech-section" id="section5">
+                <div class="tech-section-header">
+                    <h3><span class="section-number">05</span> Machine Learning Architecture</h3>
+                    <p>ML system design for each test type</p>
+                </div>
+
+                <div class="simple-explanation">
+                    <h4>📖 Simple Explanation</h4>
+                    <p>Machine learning allows our system to learn patterns from thousands of past tests. Just like an experienced engineer who has seen many tests can predict outcomes, our ML models learn from historical data to make predictions, detect anomalies, and improve accuracy over time. The more tests the system sees, the smarter it becomes.</p>
+                </div>
+
+                <div class="ml-models">
+                    <h4>ML Models by Machine Type</h4>
+                    <div class="table-wrapper">
+                        <table class="spec-table">
+                            <thead>
+                                <tr>
+                                    <th>Machine</th>
+                                    <th>ML Application</th>
+                                    <th>Model Type</th>
+                                    <th>Input Features</th>
+                                    <th>Output</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>UTM</strong></td>
+                                    <td>Yield point detection</td>
+                                    <td>LSTM/1D-CNN</td>
+                                    <td>Stress-strain curve (time series)</td>
+                                    <td>Yield point index</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>UTM</strong></td>
+                                    <td>Material classification</td>
+                                    <td>Random Forest</td>
+                                    <td>Curve shape features (15 features)</td>
+                                    <td>Material grade</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>CTM</strong></td>
+                                    <td>28-day strength prediction</td>
+                                    <td>XGBoost</td>
+                                    <td>7-day strength, mix params</td>
+                                    <td>Predicted fc28</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>CTM</strong></td>
+                                    <td>Fraud detection</td>
+                                    <td>Isolation Forest</td>
+                                    <td>Loading rate profile</td>
+                                    <td>Anomaly score</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Impact</strong></td>
+                                    <td>Ductility classification</td>
+                                    <td>SVM</td>
+                                    <td>Energy absorption pattern</td>
+                                    <td>Ductile/Brittle</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Fatigue</strong></td>
+                                    <td>Life prediction</td>
+                                    <td>Survival Analysis</td>
+                                    <td>Load history, material</td>
+                                    <td>Remaining cycles</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>All</strong></td>
+                                    <td>Anomaly detection</td>
+                                    <td>Autoencoder</td>
+                                    <td>Multi-sensor streams</td>
+                                    <td>Anomaly score</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="ml-pipeline">
+                    <h4>ML Training Pipeline (UTM Yield Detection)</h4>
+                    <div class="pipeline-visual">
+                        <div class="pipeline-step">
+                            <div class="step-num">1</div>
+                            <h5>Data Collection</h5>
+                            <p>1000+ labeled stress-strain curves with expert-marked yield points</p>
+                        </div>
+                        <div class="pipeline-step">
+                            <div class="step-num">2</div>
+                            <h5>Preprocessing</h5>
+                            <p>Normalization, resampling to 500 points, noise filtering</p>
+                        </div>
+                        <div class="pipeline-step">
+                            <div class="step-num">3</div>
+                            <h5>Feature Engineering</h5>
+                            <p>Slope changes, curvature, second derivative peaks</p>
+                        </div>
+                        <div class="pipeline-step">
+                            <div class="step-num">4</div>
+                            <h5>Model Training</h5>
+                            <p>1D-CNN with attention, 80/10/10 split</p>
+                        </div>
+                        <div class="pipeline-step">
+                            <div class="step-num">5</div>
+                            <h5>Validation</h5>
+                            <p>MAE < 0.5% of range, comparison with ISO method</p>
+                        </div>
+                        <div class="pipeline-step">
+                            <div class="step-num">6</div>
+                            <h5>Deployment</h5>
+                            <p>TensorFlow Lite on edge device, <10ms inference</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="data-requirements">
+                    <h4>Data Requirements</h4>
+                    <div class="requirements-grid">
+                        <div class="req-card">
+                            <h5>Minimum Training Samples</h5>
+                            <ul>
+                                <li>Classification: 100+ per class</li>
+                                <li>Regression: 500+ total samples</li>
+                                <li>Anomaly: 1000+ normal samples</li>
+                                <li>Time-series: 200+ sequences</li>
+                            </ul>
+                        </div>
+                        <div class="req-card">
+                            <h5>Feature Extraction</h5>
+                            <ul>
+                                <li>Statistical: mean, std, skew, kurtosis</li>
+                                <li>Geometric: area under curve, slopes</li>
+                                <li>Frequency: FFT components</li>
+                                <li>Domain: yield ratio, hardening coeff</li>
+                            </ul>
+                        </div>
+                        <div class="req-card">
+                            <h5>Label Acquisition</h5>
+                            <ul>
+                                <li>Expert annotation (gold standard)</li>
+                                <li>Standards-based automatic labels</li>
+                                <li>Semi-supervised with active learning</li>
+                                <li>Quality: inter-annotator agreement >0.9</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 6: Visualization -->
+            <div class="tech-section" id="section6">
+                <div class="tech-section-header">
+                    <h3><span class="section-number">06</span> Visualization & Reporting System</h3>
+                    <p>Complete output interface specification</p>
+                </div>
+
+                <div class="simple-explanation">
+                    <h4>📖 Simple Explanation</h4>
+                    <p>Our visualization system turns complex test data into easy-to-understand graphs and reports. Think of it like a car dashboard - instead of showing raw engine data, it shows speed, fuel level, and warning lights. Our dashboards show real-time test progress, results, and AI insights in a format that any operator can understand at a glance.</p>
+                </div>
+
+                <div class="dashboard-preview">
+                    <h4>Dashboard Layout</h4>
+                    <div class="dashboard-mockup">
+                        <div class="dash-header">
+                            <span>Machine: UTM-001</span>
+                            <span>Test: TEST-2024-0142</span>
+                            <span>Operator: Admin</span>
+                            <span class="status-live">● LIVE</span>
+                        </div>
+                        <div class="dash-main">
+                            <div class="dash-graph">
+                                <img src="https://placehold.co/500x300/1a1a2e/6366f1?text=Stress-Strain+Curve+(Live)" alt="Live Graph">
+                            </div>
+                            <div class="dash-metrics">
+                                <div class="metric">
+                                    <span class="metric-label">Current Force</span>
+                                    <span class="metric-value">45.67 kN</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Stress</span>
+                                    <span class="metric-value">456.7 MPa</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Strain</span>
+                                    <span class="metric-value">2.34%</span>
+                                </div>
+                                <div class="metric pass">
+                                    <span class="metric-label">Status</span>
+                                    <span class="metric-value">ON TRACK</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dash-secondary">
+                            <div class="dash-mini-graph">
+                                <img src="https://placehold.co/240x150/1a1a2e/10b981?text=Force+vs+Time" alt="Secondary Graph">
+                            </div>
+                            <div class="dash-ai-insights">
+                                <h5>AI Insights</h5>
+                                <p class="confidence">Confidence: 97.2%</p>
+                                <p>✓ Normal elastic behavior</p>
+                                <p>✓ Approaching yield point</p>
+                                <p>○ No anomalies detected</p>
+                            </div>
+                        </div>
+                        <div class="dash-footer">
+                            <button class="dash-btn">⏹ Stop</button>
+                            <button class="dash-btn">📊 Export</button>
+                            <button class="dash-btn">⚙️ Settings</button>
+                            <button class="dash-btn">❓ Help</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="graph-specs">
+                    <h4>Per-Machine Graph Specifications</h4>
+                    <div class="graph-grid">
+                        <div class="graph-spec">
+                            <h5>UTM</h5>
+                            <ul>
+                                <li><strong>Primary:</strong> Stress vs Strain (live)</li>
+                                <li><strong>Secondary:</strong> Force vs Displacement</li>
+                                <li><strong>Markers:</strong> Yield, UTS, Fracture points</li>
+                            </ul>
+                        </div>
+                        <div class="graph-spec">
+                            <h5>CTM</h5>
+                            <ul>
+                                <li><strong>Primary:</strong> Load vs Time</li>
+                                <li><strong>Secondary:</strong> Loading rate indicator</li>
+                                <li><strong>Markers:</strong> Peak load, Pass/Fail</li>
+                            </ul>
+                        </div>
+                        <div class="graph-spec">
+                            <h5>Fatigue</h5>
+                            <ul>
+                                <li><strong>Primary:</strong> S-N Curve (log-log)</li>
+                                <li><strong>Secondary:</strong> Cycle counter</li>
+                                <li><strong>Markers:</strong> Endurance limit, Failure</li>
+                            </ul>
+                        </div>
+                        <div class="graph-spec">
+                            <h5>Impact</h5>
+                            <ul>
+                                <li><strong>Primary:</strong> Energy vs Time</li>
+                                <li><strong>Secondary:</strong> Pendulum position</li>
+                                <li><strong>Markers:</strong> Impact moment, Energy absorbed</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="report-spec">
+                    <h4>Auto-Generated PDF Report</h4>
+                    <div class="report-preview">
+                        <img src="https://placehold.co/400x550/1a1a2e/ffffff?text=Test+Report+PDF+Template" alt="Report Template">
+                        <div class="report-sections">
+                            <h5>Required Sections:</h5>
+                            <ul>
+                                <li>✓ Header with Lab details & NABL cert</li>
+                                <li>✓ Specimen information</li>
+                                <li>✓ Test parameters & conditions</li>
+                                <li>✓ Results table with Pass/Fail</li>
+                                <li>✓ Stress-strain graph</li>
+                                <li>✓ Compliance statement (IS/ASTM)</li>
+                                <li>✓ Digital signature block</li>
+                                <li>✓ QR code for verification</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 7: Decision System -->
+            <div class="tech-section" id="section7">
+                <div class="tech-section-header">
+                    <h3><span class="section-number">07</span> Intelligent Decision System</h3>
+                    <p>AI engine for final engineering judgment</p>
+                </div>
+
+                <div class="simple-explanation">
+                    <h4>📖 Simple Explanation</h4>
+                    <p>The decision system is like having an expert engineer review every test automatically. It takes all the test data, compares it against standards, runs AI analysis, and provides a clear verdict: PASS, FAIL, or INCONCLUSIVE. It also explains why and what to do next, just like a human expert would.</p>
+                </div>
+
+                <div class="decision-architecture">
+                    <h4>Decision Engine Architecture</h4>
+                    <div class="decision-flow">
+                        <div class="decision-layer input">
+                            <h5>Input Layer</h5>
+                            <div class="layer-items">
+                                <span>Test Measurements</span>
+                                <span>Specimen Data</span>
+                                <span>Context (Standards)</span>
+                                <span>Historical Data</span>
+                            </div>
+                        </div>
+                        <div class="decision-arrow">↓</div>
+                        <div class="decision-layer processing">
+                            <h5>Processing Layer</h5>
+                            <div class="layer-items">
+                                <span>Rule Engine</span>
+                                <span>ML Models</span>
+                                <span>Statistical Analysis</span>
+                                <span>Anomaly Detection</span>
+                            </div>
+                        </div>
+                        <div class="decision-arrow">↓</div>
+                        <div class="decision-layer output">
+                            <h5>Output Layer</h5>
+                            <div class="layer-items">
+                                <span>Verdict (PASS/FAIL)</span>
+                                <span>Confidence Score</span>
+                                <span>Evidence</span>
+                                <span>Recommendations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="decision-examples">
+                    <h4>Decision Output Examples</h4>
+
+                    <div class="decision-example pass">
+                        <div class="example-header">
+                            <span class="verdict pass">✓ PASS</span>
+                            <span class="machine-type">UTM - Steel Rebar</span>
+                        </div>
+                        <pre class="code-block"><code>{
+  "verdict": "PASS",
+  "confidence": 97.2,
+  "standard": "IS 1786:2008",
+  "material_grade": "Fe 500D",
+  "results": {
+    "yield_strength": {
+      "value": 512, "unit": "MPa",
+      "requirement": "≥500", "status": "PASS"
+    },
+    "ultimate_strength": {
+      "value": 628, "unit": "MPa",
+      "requirement": "≥545", "status": "PASS"
+    },
+    "elongation": {
+      "value": 18.5, "unit": "%",
+      "requirement": "≥12", "status": "PASS"
+    },
+    "uts_ys_ratio": {
+      "value": 1.23,
+      "requirement": "≥1.08", "status": "PASS"
+    }
+  },
+  "insights": [
+    "Yield strength 2.4% above minimum",
+    "Material consistent with Fe 500D grade",
+    "Test quality: Good (no anomalies)"
+  ],
+  "recommendations": []
+}</code></pre>
+                    </div>
+
+                    <div class="decision-example fail">
+                        <div class="example-header">
+                            <span class="verdict fail">✗ FAIL</span>
+                            <span class="machine-type">CTM - Concrete Cube</span>
+                        </div>
+                        <pre class="code-block"><code>{
+  "verdict": "FAIL",
+  "confidence": 94.8,
+  "standard": "IS 456:2000",
+  "target_grade": "M30",
+  "results": {
+    "compressive_strength": {
+      "value": 21.5, "unit": "MPa",
+      "requirement": "≥23", "status": "FAIL"
+    }
+  },
+  "insights": [
+    "Strength 6.5% below individual minimum",
+    "Loading rate was correct (no procedural issues)",
+    "Similar to M25 grade characteristics"
+  ],
+  "recommendations": [
+    "Reject this cube - does not meet M30",
+    "Test additional samples from same batch",
+    "Review mix design if multiple failures",
+    "Consider downgrading to M25 if acceptable"
+  ]
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 8: Scalability -->
+            <div class="tech-section" id="section8">
+                <div class="tech-section-header">
+                    <h3><span class="section-number">08</span> Scalability & Deployment Architecture</h3>
+                    <p>Production-ready, scalable system design</p>
+                </div>
+
+                <div class="simple-explanation">
+                    <h4>📖 Simple Explanation</h4>
+                    <p>Our system is designed to grow with your needs. Start with one machine in a single lab (MVP), expand to multiple labs (Growth), and scale to enterprise level with hundreds of machines. Think of it like building blocks - the same core technology works at every scale, you just add more pieces as you grow.</p>
+                </div>
+
+                <div class="deployment-tiers">
+                    <h4>Deployment Architecture Tiers</h4>
+                    <div class="tier-grid">
+                        <div class="tier-card mvp">
+                            <div class="tier-header">
+                                <span class="tier-badge">MVP</span>
+                                <h5>Single Lab</h5>
+                            </div>
+                            <ul>
+                                <li>1-5 machines</li>
+                                <li>Local edge + cloud dashboard</li>
+                                <li>Single-tenant instance</li>
+                                <li>Basic reporting</li>
+                            </ul>
+                            <div class="tier-cost">₹1-3 Lakhs</div>
+                        </div>
+                        <div class="tier-card growth">
+                            <div class="tier-header">
+                                <span class="tier-badge">Growth</span>
+                                <h5>Multi-Lab</h5>
+                            </div>
+                            <ul>
+                                <li>10-50 machines</li>
+                                <li>Centralized cloud platform</li>
+                                <li>Multi-tenant architecture</li>
+                                <li>Fleet management portal</li>
+                            </ul>
+                            <div class="tier-cost">₹5-15 Lakhs</div>
+                        </div>
+                        <div class="tier-card enterprise">
+                            <div class="tier-header">
+                                <span class="tier-badge">Enterprise</span>
+                                <h5>Scale</h5>
+                            </div>
+                            <ul>
+                                <li>100+ machines</li>
+                                <li>Dedicated infrastructure</li>
+                                <li>On-premise option</li>
+                                <li>Custom integrations (ERP/LIMS)</li>
+                            </ul>
+                            <div class="tier-cost">Custom Pricing</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="standards-compliance">
+                    <h4>Standards Compliance Matrix</h4>
+                    <div class="table-wrapper">
+                        <table class="spec-table">
+                            <thead>
+                                <tr>
+                                    <th>Standard</th>
+                                    <th>Applicability</th>
+                                    <th>System Support</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>IS 1786</strong></td>
+                                    <td>Steel rebars (UTM)</td>
+                                    <td>Auto-compliance, grade classification</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>IS 516</strong></td>
+                                    <td>Concrete testing (CTM)</td>
+                                    <td>Loading rate monitoring, report format</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>IS 1500</strong></td>
+                                    <td>Hardness testing</td>
+                                    <td>Scale selection, HRC/HRB calculation</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>ASTM E8</strong></td>
+                                    <td>Metallic materials (UTM)</td>
+                                    <td>Strain rate control, yield calculation</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>ASTM C39</strong></td>
+                                    <td>Concrete cylinders</td>
+                                    <td>Geometry correction, capping check</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>ISO 6892</strong></td>
+                                    <td>Metallic materials</td>
+                                    <td>Cross-head speed control</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="startup-checklist">
+                    <h4>Startup Readiness Checklist</h4>
+                    <div class="checklist-grid">
+                        <div class="checklist-section">
+                            <h5>Product Readiness</h5>
+                            <ul class="checklist">
+                                <li class="done">MVP hardware kit (BOM finalized)</li>
+                                <li class="done">Firmware tested on 3+ machines</li>
+                                <li class="progress">Cloud platform core features</li>
+                                <li class="pending">Mobile app (basic monitoring)</li>
+                                <li class="pending">Documentation complete</li>
+                            </ul>
+                        </div>
+                        <div class="checklist-section">
+                            <h5>Market Readiness</h5>
+                            <ul class="checklist">
+                                <li class="progress">Pilot installations (2-3)</li>
+                                <li class="pending">Customer testimonials / LOIs</li>
+                                <li class="done">Pricing validated</li>
+                                <li class="done">Go-to-market plan</li>
+                            </ul>
+                        </div>
+                        <div class="checklist-section">
+                            <h5>Funding Readiness</h5>
+                            <ul class="checklist">
+                                <li class="done">Technical architecture doc</li>
+                                <li class="done">Financial projections (3-year)</li>
+                                <li class="done">Team composition</li>
+                                <li class="progress">IP strategy defined</li>
+                                <li class="done">Competitive analysis</li>
+                            </ul>
+                        </div>
+                        <div class="checklist-section">
+                            <h5>Regulatory Readiness</h5>
+                            <ul class="checklist">
+                                <li class="progress">NABL accreditation pathway</li>
+                                <li class="pending">BIS certification mapping</li>
+                                <li class="done">Data privacy compliance</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section class="section roadmap" id="roadmap">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Implementation</span>
+                <h2 class="section-title">Development Roadmap</h2>
+                <p class="section-desc">Phased implementation plan from MVP to production</p>
+            </div>
+            <div class="roadmap-timeline">
+                <div class="roadmap-phase">
+                    <div class="phase-marker">
+                        <span class="phase-num">1</span>
+                    </div>
+                    <div class="phase-content">
+                        <h4>Phase 1: MVP</h4>
+                        <span class="phase-duration">3 Months</span>
+                        <ul>
+                            <li>Core sensor kit for UTM & CTM</li>
+                            <li>Basic data acquisition firmware</li>
+                            <li>Cloud dashboard (read-only)</li>
+                            <li>PDF report generation</li>
+                            <li>2 pilot installations</li>
+                        </ul>
+                        <div class="phase-deliverables">
+                            <strong>Deliverables:</strong> Working prototype, pilot feedback
+                        </div>
+                    </div>
+                </div>
+                <div class="roadmap-phase">
+                    <div class="phase-marker">
+                        <span class="phase-num">2</span>
+                    </div>
+                    <div class="phase-content">
+                        <h4>Phase 2: Beta</h4>
+                        <span class="phase-duration">6 Months</span>
+                        <ul>
+                            <li>Expand to 5 machine types</li>
+                            <li>ML model training & deployment</li>
+                            <li>Mobile app (Android)</li>
+                            <li>Multi-lab support</li>
+                            <li>NABL compliance features</li>
+                            <li>10+ installations</li>
+                        </ul>
+                        <div class="phase-deliverables">
+                            <strong>Deliverables:</strong> Beta product, revenue generation
+                        </div>
+                    </div>
+                </div>
+                <div class="roadmap-phase">
+                    <div class="phase-marker">
+                        <span class="phase-num">3</span>
+                    </div>
+                    <div class="phase-content">
+                        <h4>Phase 3: Production</h4>
+                        <span class="phase-duration">12 Months</span>
+                        <ul>
+                            <li>All 10 machine types supported</li>
+                            <li>Advanced AI features (prediction, anomaly)</li>
+                            <li>iOS app, desktop client</li>
+                            <li>Enterprise features (SSO, API)</li>
+                            <li>Partner integrations</li>
+                            <li>50+ installations</li>
+                        </ul>
+                        <div class="phase-deliverables">
+                            <strong>Deliverables:</strong> Market-ready product, Series A ready
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Executive Summary -->
+    <section class="section summary" id="summary">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Executive Summary</span>
+                <h2 class="section-title">Investment Highlights</h2>
+            </div>
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <h4>Total System Cost</h4>
+                    <p class="summary-value">₹25,000 - ₹75,000</p>
+                    <p class="summary-desc">Per machine retrofit kit (10% of replacement cost)</p>
+                </div>
+                <div class="summary-card">
+                    <h4>Target Market Size</h4>
+                    <p class="summary-value">5,000+ Labs</p>
+                    <p class="summary-desc">Engineering colleges + construction labs in India</p>
+                </div>
+                <div class="summary-card">
+                    <h4>Revenue Model</h4>
+                    <p class="summary-value">Hardware + SaaS</p>
+                    <p class="summary-desc">One-time kit + ₹5,000-15,000/month subscription</p>
+                </div>
+                <div class="summary-card">
+                    <h4>Competitive Advantage</h4>
+                    <p class="summary-value">AI + Standards</p>
+                    <p class="summary-desc">First AI-native solution compliant with Indian standards</p>
+                </div>
+            </div>
+            <div class="key-decisions">
+                <h4>Key Architectural Decisions</h4>
+                <div class="decisions-grid">
+                    <div class="decision-item">
+                        <span class="decision-icon">🔌</span>
+                        <h5>Hybrid Edge-Cloud</h5>
+                        <p>Real-time processing at edge, ML training in cloud</p>
+                    </div>
+                    <div class="decision-item">
+                        <span class="decision-icon">📊</span>
+                        <h5>Standards-First Design</h5>
+                        <p>Built around IS/ASTM compliance from day one</p>
+                    </div>
+                    <div class="decision-item">
+                        <span class="decision-icon">🔧</span>
+                        <h5>Non-Invasive Retrofit</h5>
+                        <p>No modification to existing machine calibration</p>
+                    </div>
+                    <div class="decision-item">
+                        <span class="decision-icon">🤖</span>
+                        <h5>Modular ML Pipeline</h5>
+                        <p>Machine-specific models with shared infrastructure</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2>Ready to Modernize Your Testing Lab?</h2>
+                    <p>Contact us for a demo, pilot program, or investment discussion.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>contact@librametrics.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Chennai, Tamil Nadu, India</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🏷️</span>
+                            <span>TANSEED 8.0 Applicant</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">Interest</label>
+                            <select id="interest" name="interest">
+                                <option value="demo">Request Demo</option>
+                                <option value="pilot">Pilot Program</option>
+                                <option value="investment">Investment Discussion</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">LibraMetrics</span>
+                    <p>Smart Testing Infrastructure for India</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#machines">Machines</a>
+                    <a href="#sections">Documentation</a>
+                    <a href="#roadmap">Roadmap</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-legal">
+                    <p>&copy; 2024 LibraMetrics Technologies Private Limited. All rights reserved.</p>
+                    <p>Deep-Tech Startup | TANSEED 8.0 Applicant</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
