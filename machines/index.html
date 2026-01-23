@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MachineHub - Civil & Mechanical Machines Directory</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" onclick="showHome()">
+                <i class="fas fa-cogs"></i>
+                <span>MachineHub</span>
+            </a>
+
+            <!-- Mobile menu toggle -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Navigation links -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" onclick="showHome()" class="nav-link active">Home</a></li>
+                <li class="nav-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">
+                        Categories <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#" onclick="showCategory('testing')"><i class="fas fa-vial"></i> Testing Machines</a></li>
+                        <li><a href="#" onclick="showCategory('rotating')"><i class="fas fa-sync-alt"></i> Rotating Machinery</a></li>
+                        <li><a href="#" onclick="showCategory('structural')"><i class="fas fa-archway"></i> Structural Systems</a></li>
+                        <li><a href="#" onclick="showCategory('heavy')"><i class="fas fa-truck-loading"></i> Heavy Equipment</a></li>
+                        <li><a href="#" onclick="showCategory('manufacturing')"><i class="fas fa-industry"></i> Manufacturing Machines</a></li>
+                        <li><a href="#" onclick="showCategory('fluid')"><i class="fas fa-water"></i> Fluid Systems</a></li>
+                        <li><a href="#" onclick="showCategory('thermal')"><i class="fas fa-fire"></i> Thermal Systems</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" onclick="showAllMachines()" class="nav-link">All Machines</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+
+            <!-- Search bar -->
+            <div class="nav-search">
+                <input type="text" id="searchInput" placeholder="Search machines..." onkeyup="handleSearch(event)">
+                <button onclick="performSearch()"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="main-content" id="mainContent">
+        <!-- Home Page Content (default view) -->
+        <section class="home-section" id="homeSection">
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Civil & Mechanical Machines Directory</h1>
+                    <p>Comprehensive database of testing machines, rotating machinery, structural systems, and industrial equipment</p>
+                    <div class="hero-search">
+                        <input type="text" id="heroSearchInput" placeholder="Search for any machine...">
+                        <button onclick="performHeroSearch()"><i class="fas fa-search"></i> Search</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number" id="totalMachines">0</span>
+                            <span class="stat-label">Machines</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">7</span>
+                            <span class="stat-label">Categories</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Applications</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categories Section -->
+            <section class="categories-section">
+                <div class="container">
+                    <h2 class="section-title">Browse by Category</h2>
+                    <p class="section-subtitle">Explore our comprehensive collection of machines organized by domain</p>
+
+                    <div class="categories-grid">
+                        <!-- Testing Machines -->
+                        <div class="category-card" onclick="showCategory('testing')">
+                            <div class="category-icon">
+                                <i class="fas fa-vial"></i>
+                            </div>
+                            <h3>Testing Machines</h3>
+                            <p>UTM, CTM, Tensile, Flexural, Hardness, Impact testing equipment</p>
+                            <span class="category-count" id="testing-count">0 machines</span>
+                            <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </div>
+
+                        <!-- Rotating Machinery -->
+                        <div class="category-card" onclick="showCategory('rotating')">
+                            <div class="category-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h3>Rotating Machinery</h3>
+                            <p>Motors, turbines, pumps, compressors, and rotating equipment</p>
+                            <span class="category-count" id="rotating-count">0 machines</span>
+                            <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </div>
+
+                        <!-- Structural Systems -->
+                        <div class="category-card" onclick="showCategory('structural')">
+                            <div class="category-icon">
+                                <i class="fas fa-archway"></i>
+                            </div>
+                            <h3>Structural Systems</h3>
+                            <p>Bridges, beams, trusses, and structural components</p>
+                            <span class="category-count" id="structural-count">0 machines</span>
+                            <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </div>
+
+                        <!-- Heavy Equipment -->
+                        <div class="category-card" onclick="showCategory('heavy')">
+                            <div class="category-icon">
+                                <i class="fas fa-truck-loading"></i>
+                            </div>
+                            <h3>Heavy Equipment</h3>
+                            <p>Cranes, hydraulic presses, and heavy industrial machinery</p>
+                            <span class="category-count" id="heavy-count">0 machines</span>
+                            <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </div>
+
+                        <!-- Manufacturing Machines -->
+                        <div class="category-card" onclick="showCategory('manufacturing')">
+                            <div class="category-icon">
+                                <i class="fas fa-industry"></i>
+                            </div>
+                            <h3>Manufacturing Machines</h3>
+                            <p>CNC machines, lathes, milling machines, and production equipment</p>
+                            <span class="category-count" id="manufacturing-count">0 machines</span>
+                            <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </div>
+
+                        <!-- Fluid Systems -->
+                        <div class="category-card" onclick="showCategory('fluid')">
+                            <div class="category-icon">
+                                <i class="fas fa-water"></i>
+                            </div>
+                            <h3>Fluid Systems</h3>
+                            <p>Valves, pipelines, hydraulic systems, and fluid handling</p>
+                            <span class="category-count" id="fluid-count">0 machines</span>
+                            <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </div>
+
+                        <!-- Thermal Systems -->
+                        <div class="category-card" onclick="showCategory('thermal')">
+                            <div class="category-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <h3>Thermal Systems</h3>
+                            <p>Heat exchangers, boilers, furnaces, and thermal equipment</p>
+                            <span class="category-count" id="thermal-count">0 machines</span>
+                            <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Machines Section -->
+            <section class="featured-section">
+                <div class="container">
+                    <h2 class="section-title">Featured Machines</h2>
+                    <p class="section-subtitle">Popular and commonly used machines across industries</p>
+                    <div class="featured-grid" id="featuredGrid">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Category Page Content -->
+        <section class="category-section" id="categorySection" style="display: none;">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="#" onclick="showHome()">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span id="categoryBreadcrumb">Category</span>
+                </div>
+
+                <div class="category-header">
+                    <div class="category-header-icon" id="categoryHeaderIcon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="category-header-info">
+                        <h1 id="categoryTitle">Category Name</h1>
+                        <p id="categoryDescription">Category description goes here</p>
+                    </div>
+                </div>
+
+                <!-- Filter and Sort Options -->
+                <div class="filter-bar">
+                    <div class="filter-search">
+                        <input type="text" id="categorySearchInput" placeholder="Search in this category..." onkeyup="filterCategoryMachines()">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="filter-options">
+                        <select id="sortSelect" onchange="sortMachines()">
+                            <option value="name-asc">Name (A-Z)</option>
+                            <option value="name-desc">Name (Z-A)</option>
+                        </select>
+                        <button class="view-toggle" onclick="toggleView('grid')" id="gridViewBtn" title="Grid View">
+                            <i class="fas fa-th-large"></i>
+                        </button>
+                        <button class="view-toggle" onclick="toggleView('table')" id="tableViewBtn" title="Table View">
+                            <i class="fas fa-table"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Machines Grid View -->
+                <div class="machines-grid" id="machinesGrid">
+                    <!-- Populated by JavaScript -->
+                </div>
+
+                <!-- Machines Table View -->
+                <div class="machines-table-container" id="machinesTable" style="display: none;">
+                    <table class="machines-table">
+                        <thead>
+                            <tr>
+                                <th>Machine Name</th>
+                                <th>Description</th>
+                                <th>Domain</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="machinesTableBody">
+                            <!-- Populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- All Machines Page -->
+        <section class="all-machines-section" id="allMachinesSection" style="display: none;">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="#" onclick="showHome()">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>All Machines</span>
+                </div>
+
+                <h1 class="page-title">All Machines</h1>
+                <p class="page-subtitle">Complete directory of all civil and mechanical machines</p>
+
+                <!-- Filter Bar -->
+                <div class="filter-bar">
+                    <div class="filter-search">
+                        <input type="text" id="allMachinesSearchInput" placeholder="Search all machines..." onkeyup="filterAllMachines()">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="filter-options">
+                        <select id="categoryFilter" onchange="filterAllMachines()">
+                            <option value="all">All Categories</option>
+                            <option value="testing">Testing Machines</option>
+                            <option value="rotating">Rotating Machinery</option>
+                            <option value="structural">Structural Systems</option>
+                            <option value="heavy">Heavy Equipment</option>
+                            <option value="manufacturing">Manufacturing Machines</option>
+                            <option value="fluid">Fluid Systems</option>
+                            <option value="thermal">Thermal Systems</option>
+                        </select>
+                        <select id="allSortSelect" onchange="filterAllMachines()">
+                            <option value="name-asc">Name (A-Z)</option>
+                            <option value="name-desc">Name (Z-A)</option>
+                            <option value="category">By Category</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="all-machines-grid" id="allMachinesGrid">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Results Page -->
+        <section class="search-results-section" id="searchResultsSection" style="display: none;">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="#" onclick="showHome()">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Search Results</span>
+                </div>
+
+                <h1 class="page-title">Search Results</h1>
+                <p class="page-subtitle" id="searchResultsSubtitle">Showing results for ""</p>
+
+                <div class="search-results-grid" id="searchResultsGrid">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Machine Detail Modal -->
+    <div class="modal-overlay" id="machineModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="modal-header">
+                <div class="modal-image" id="modalImage">
+                    <i class="fas fa-cogs"></i>
+                </div>
+                <div class="modal-title-section">
+                    <span class="modal-category" id="modalCategory">Category</span>
+                    <h2 id="modalTitle">Machine Name</h2>
+                </div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h3><i class="fas fa-info-circle"></i> Description</h3>
+                    <p id="modalDescription">Description goes here</p>
+                </div>
+
+                <div class="modal-section">
+                    <h3><i class="fas fa-cog"></i> Working Principle</h3>
+                    <p id="modalWorking">Working principle goes here</p>
+                </div>
+
+                <div class="modal-section">
+                    <h3><i class="fas fa-tags"></i> Domain</h3>
+                    <p id="modalDomain">Domain information</p>
+                </div>
+
+                <div class="modal-section" id="modalApplicationsSection">
+                    <h3><i class="fas fa-flask"></i> Applications</h3>
+                    <ul id="modalApplications">
+                        <!-- Populated by JavaScript -->
+                    </ul>
+                </div>
+
+                <div class="modal-section" id="modalSpecsSection">
+                    <h3><i class="fas fa-list-ul"></i> Key Specifications</h3>
+                    <div class="specs-table" id="modalSpecs">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-cogs"></i> MachineHub</h4>
+                    <p>Comprehensive directory of civil and mechanical machines for engineers, students, and industry professionals.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#" onclick="showHome()">Home</a></li>
+                        <li><a href="#" onclick="showAllMachines()">All Machines</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#" onclick="showCategory('testing')">Testing Machines</a></li>
+                        <li><a href="#" onclick="showCategory('rotating')">Rotating Machinery</a></li>
+                        <li><a href="#" onclick="showCategory('manufacturing')">Manufacturing</a></li>
+                        <li><a href="#" onclick="showCategory('thermal')">Thermal Systems</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MachineHub. All rights reserved. | Designed for Engineers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
